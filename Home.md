@@ -1,13 +1,13 @@
 # # Installation instructions
 
-## With the Unity Package Manager (recommended)
+### With the Unity Package Manager (recommended)
 
 1. In a Unity project, in the toolbar, select Window -> Package Manager.
 2. Select '+' -> add package from git URL...
 3. Fill in: https://github.com/DenSheneer/DialogueGraphEditor.git
 4. Press Add.
 
-## Manual download
+### Manual download
 1. Download the latest release as a zip.
 2. Extract the zip into your Unity project.
 3. In a Unity project, in the toolbar, select Window -> Package Manager.
@@ -16,13 +16,13 @@
 
 # Getting started
 
-## Creating a dialogue tree
+### Creating a dialogue tree
 
 * There is a new 'Dialogue' tab in the toolbar.
 * You can create Actor objects and open the editor from here.
 * When creating a dialogue tree, do not forget to name and save it.
 
-## Displaying the dialogue
+### Displaying the dialogue
 1. Basic prefabs are provided in the package folder. (DialogueGraphEditor/Prefabs)
 2. Drag the prefabs into the scene.
 3. In the SceneController, select the SceneEvent as it's Scene Event.
