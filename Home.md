@@ -20,7 +20,7 @@
 
 * There is a new 'Dialogue' tab in the toolbar.
 * You can create Actor objects and open the editor from here.
-* When creating a dialogue tree, do not forget to name and save it.
+* When creating a dialogue tree in the editor, do not forget to name and save it.
 
 ### Displaying the dialogue
 1. Basic prefabs are provided in the package folder. (DialogueGraphEditor/Prefabs)
