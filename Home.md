@@ -1,6 +1,6 @@
 # # Installation instructions
 
-In a Unity project, in the toolbar, select Window -> Package Manager
-Select '+' -> add package from git URL...
-Fill in: https://github.com/DenSheneer/DialogueGraphEditor.git
-Press Add
+1. In a Unity project, in the toolbar, select Window -> Package Manager
+2. Select '+' -> add package from git URL...
+3. Fill in: https://github.com/DenSheneer/DialogueGraphEditor.git
+4. Press Add
