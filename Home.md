@@ -1,4 +1,4 @@
-# # Installation instructions
+# Installation instructions
 
 ### With the Unity Package Manager (recommended)
 
