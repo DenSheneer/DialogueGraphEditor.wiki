@@ -25,6 +25,7 @@
 ### Displaying the dialogue
 1. Basic prefabs are provided in the package folder. (DialogueGraphEditor/Prefabs)
 2. Drag the prefabs into the scene.
-3. In the SceneController, select the SceneEvent as it's Scene Event.
-4. Select the newly created Dialogue Object in the the SceneEvent.
-5. Play the scene.
+3. Make sure there is en Event System present in the scene, or the buttons won't work! (Game Object -> UI -> Event System)
+4. In the SceneController, select the SceneEvent as it's Scene Event.
+5. Select the newly created Dialogue Object in the the SceneEvent.
+6. Play the scene.
